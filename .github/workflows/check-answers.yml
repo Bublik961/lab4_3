@@ -16,7 +16,7 @@ jobs:
         run: g++ -std=c++17 linearAlgor/main.cpp -o solution
 
       - name: Build Tester
-        run: g++ -std=c++17 tester/tester.cpp -o tester
+        run: g++ -std=c++17 tester/tester.cpp -o run_tester
 
       - name: Run Tests
-        run: ./tester
+        run: ./run_tester
